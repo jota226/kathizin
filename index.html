@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Kath 💖</title>
+  <style>
+    body {
+      background-color: #fff0f5;
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    #container {
+      margin-top: 100px;
+    }
+
+    button {
+      background-color: #ff69b4;
+      border: none;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 25px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 15px;
+    }
+
+    button:hover {
+      background-color: #ff85c1;
+      transform: scale(1.05);
+    }
+
+    #motivos div {
+      display: none;
+      margin-top: 60px;
+    }
+
+    img {
+      width: 220px;
+      border-radius: 15px;
+      margin-top: 10px;
+    }
+
+    p {
+      font-size: 1.1em;
+      max-width: 400px;
+      margin: 15px auto;
+    }
+
+    h2 {
+      color: #e91e63;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="container">
+    <h1>Para Meu Amor 💕</h1>
+    <button onclick="mostrarMotivo()">Mostrar os motivos...</button>
+  </div>
+
+  <div id="motivos">
+
+    <div id="motivo1">
+      <h2>Motivo 1</h2>
+      <img src="cv.jpg" alt="alegria">
+      <p>Você é a pessoa que mais alegra meu dia, o motivo da minha felicidade.</p>
+      <button class="avancar" onclick="proximoMotivo(1)">Avançar</button>
+    </div>
+
+    <div id="motivo2">
+      <h2>Motivo 2</h2>
+      <img src="primeiracompra.jpg" alt="companheirismo">
+      <p>Você é a mulher que ficou comigo mesmo quando tudo parecia difícil.</p>
+      <button class="avancar" onclick="proximoMotivo(2)">Avançar</button>
+    </div>
+
+    <div id="motivo3">
+      <h2>Motivo 3</h2>
+      <img src="Screenshot_20250205-140509.png" alt="risadas">
+      <p>Porque eu amo ouvir tua risada e te ver feliz.</p>
+      <button class="avancar" onclick="proximoMotivo(3)">Avançar</button>
+    </div>
+
+    <div id="motivo4">
+      <h2>Motivo 4</h2>
+      <img src="bein.jpg" alt="olhar">
+      <p>Seu toque, seu beijo, tudo que tu faz é perfeito.</p>
+      <button class="avancar" onclick="proximoMotivo(4)">Avançar</button>
+    </div>
+
+    <div id="motivo5">
+      <h2>Motivo 5</h2>
+      <img src="primiraviagem.jpg" alt="abraço">
+      <p>Te sentir por inteiro, tua alma,teu espirito, estar contigo.</p>
+      <button class="avancar" onclick="proximoMotivo(5)">Avançar</button>
+    </div>
+
+    <div id="motivo6">
+      <h2>Motivo 6</h2>
+      <img src="IMG-20250331-WA0020.jpg" alt="paciência">
+      <p>A paciência incrível que você tem comigo, mesmo quando eu merecia menos.</p>
+      <button class="avancar" onclick="proximoMotivo(6)">Avançar</button>
+    </div>
+
+    <div id="motivo7">
+      <h2>Motivo 7</h2>
+      <img src="primeiroanonovo.jpg" alt="detalhes">
+      <p>Porque você se importa com cada pequeno detalhe, e isso me cativa e me deixa completamentamente apaixonado.</p>
+      <button class="avancar" onclick="proximoMotivo(7)">Avançar</button>
+    </div>
+
+    <div id="motivo8">
+      <h2>Motivo 8</h2>
+      <img src="voltadaviagem.jpg" alt="parceria">
+      <p>Pelas loucuras que a gente faz que nem na viagem.</p>
+      <button class="avancar" onclick="proximoMotivo(8)">Avançar</button>
+    </div>
+
+    <div id="motivo9">
+      <h2>Motivo 9</h2>
+      <img src="IMG-20250322-WA0014.jpg" alt="amor">
+      <p>Porque te amar é a coisa mais fácil e mais linda que já aconteceu na minha vida, e eu vou continuar te amando pra sempre e sempre, porque desde o dia em que eu te vi eu sempre soube que você era a muie destinada a ser minha, Eu te amo muito meu amor e estamos proximos de 1 anos juntos e cada mês que passa é mais maravilhoso, obrigado por tudo, por você ser você e sempre saiba que eu te amo muito e sempre vou amar, Feliz 11 Meses Meu Amor.</p>
+      <button class="avancar" onclick="finalizar()">Finalizar 💖</button>
+    </div>
+
+  </div>
+
+  <script>
+    function mostrarMotivo() {
+      document.getElementById("container").style.display = "none";
+      document.getElementById("motivo1").style.display = "block";
+    }
+
+    function proximoMotivo(num) {
+      document.getElementById(`motivo${num}`).style.display = "none";
+      document.getElementById(`motivo${num + 1}`).style.display = "block";
+    }
+
+    function finalizar() {
+      document.getElementById("motivos").innerHTML = `
+        <h2>💞 E o maior motivo de todos 💞</h2>
+        <p>É simplesmente porque você é você, e você é tudo que eu preciso❤️</p>
+      `;
+    }
+  </script>
+
+</body>
+</html>
